@@ -27,8 +27,8 @@ I love exploring the frontiers of technology and turning ideas into reality with
 ## 📫 Connect with Me
 
 - 🌐 Portfolio: _Coming soon!_
-- 💼 LinkedIn: [linkedin.com/in/nikit-kumar-paudel](https://linkedin.com) <!-- Replace with your actual link -->
-- 📧 Email: _your_email@example.com_ <!-- Replace with your real email or leave it out -->
+- 💼 LinkedIn: [linkedin.com/in/nikit-kumar-paudel](https://linkedin.com) 
+- 📧 Email: nikitpaudel82@gmail.com 
 
 ---
 
